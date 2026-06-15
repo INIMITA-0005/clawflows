@@ -1,5 +1,9 @@
 # Updates
 
+## Sun, Jun 14
+
+- 🍜 **New build-meal-pick workflow** — Decision fatigue at lunch? At dinner? Not on Dave's watch! This little guy makes the call for you — ONE confident pick plus two backups, tuned to your tastes, the weather, your schedule, and what you ate yesterday. Runs at 11am and 5pm so the "what should we eat" debate dies before it starts. Less staring at delivery apps, more eating bananas... err, food! 🍌
+
 ## Thu, Mar 20
 
 - 🐛 **Essentials Pack actually enables now** — The installer was checking `workflows/available/` instead of `workflows/available/community/`, so the 4 essentials never actually got enabled. The banana was in the wrong basket this whole time! 🍌

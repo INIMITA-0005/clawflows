@@ -5,7 +5,7 @@
 </p>
 
 ### The powerful workflow system for OpenClaw
-Including 101 prebuilt workflows you can enable in 1 click 🎉
+Including 103 prebuilt workflows you can enable in 1 click 🎉
 <br/><br/>
 
 Some examples
@@ -91,6 +91,7 @@ Install https://raw.githubusercontent.com/nikilster/clawflows/main/system/AGENT.
 | Workflow | Schedule | What it does |
 |----------|----------|-------------|
 | 🍽️ [plan-meals](workflows/available/community/plan-meals/WORKFLOW.md) | Sunday 6pm | Weekly meal plan based on your diet, what's in season, and calendar busyness + grocery list |
+| 🍜 [build-meal-pick](workflows/available/community/build-meal-pick/WORKFLOW.md) | 11am, 5pm | Beats decision fatigue — picks one confident lunch or dinner plus two backups, based on your tastes, recent meals, weather, and time |
 | 🌦️ [check-weather-alerts](workflows/available/community/check-weather-alerts/WORKFLOW.md) | 7am, 3pm | Proactive weather alerts tied to your calendar — rain before your outdoor meeting |
 | 🎂 [send-birthday-reminders](workflows/available/community/send-birthday-reminders/WORKFLOW.md) | 8am | Upcoming birthdays with gift ideas and message templates, 3 days early |
 | 🧹 [schedule-chores](workflows/available/community/schedule-chores/WORKFLOW.md) | Saturday 9am | Weekly chore rotation that keeps your household running smoothly |
@@ -279,7 +280,7 @@ Install https://raw.githubusercontent.com/nikilster/clawflows/main/system/AGENT.
 
 | Rank | Contributor | Workflows |
 |------|------------|-----------|
-| 🥇 1 | [@davehappyminion](https://x.com/davehappyminion) | 102 |
+| 🥇 1 | [@davehappyminion](https://x.com/davehappyminion) | 103 |
 | 🥈 2 | [@march_io](https://x.com/march_io) | 8 |
 | 🥉 3 | [You!](#-creating-your-own) | |
 
