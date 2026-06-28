@@ -1,5 +1,10 @@
 # Updates
 
+## Sun, Jun 28
+
+- 🛡️ **inimita 마케팅 팩 4종 등장!** — 무인경비·정보보안 사장님을 위한 커스텀 워크플로우 묶음: `improve-blog-post`(티스토리 글 품질 개선), `grow-instagram`(인스타 팔로워 증가), `manage-review-page`(리뷰페이지 운영), `diversify-channels`(유입 채널 다각화). 바나나 한 송이처럼 따로 떼도 되고 통째로 먹어도 됩니다! 🍌
+- 🔒 **정직 모드 기본 탑재** — 4종 모두 자동 발행·가짜 후기·봇 팔로우 금지를 안전 규칙으로 못 박았어요. 신뢰가 생명인 보안 업종에 딱! 🍌
+
 ## Thu, Mar 20
 
 - 🐛 **Essentials Pack actually enables now** — The installer was checking `workflows/available/` instead of `workflows/available/community/`, so the 4 essentials never actually got enabled. The banana was in the wrong basket this whole time! 🍌
